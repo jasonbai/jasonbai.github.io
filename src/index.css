@@ -675,6 +675,15 @@ h2 > span {
   font-family: "Songti SC", serif;
   font-style: italic;
 }
+.about-motto {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-family: "Avenir Next", sans-serif;
+  font-size: clamp(15px, 1.5vw, 18px);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.025em;
+}
 .about-signature {
   display: flex;
   gap: 13px;

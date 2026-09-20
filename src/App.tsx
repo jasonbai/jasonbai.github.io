@@ -448,10 +448,11 @@ export default function App() {
           <motion.div {...reveal}>
             <p className="eyebrow">02 / THE BUILDER</p>
             <h2>
-              持续构建，
+              保持热爱，
               <br />
-              也持续<span className="serif-word">提问。</span>
+              充满<span className="serif-word">好奇</span>
             </h2>
+            <p className="about-motto" lang="en">Stay hungry, stay foolish</p>
             <div className="about-signature">
               <img src={siteLogo} alt="尾灯白 的头像" width="44" height="44" />
               <div>
