@@ -154,6 +154,7 @@ const reveal = {
 };
 
 export default function App() {
+  const [cursorPaused, setCursorPaused] = useState(false);
   const [openProject, setOpenProject] = useState<number | null>(null);
   const wechatDialog = useRef<HTMLDialogElement>(null);
   const wechatButton = (
@@ -205,15 +206,22 @@ export default function App() {
               Vibe in,
               <br />
               <span>value out.</span>
-              <i className="terminal-cursor">▍</i>
+              <button
+                type="button"
+                className={`terminal-cursor${cursorPaused ? ' is-paused' : ''}`}
+                aria-label={cursorPaused ? '播放标题光标动效' : '暂停标题光标动效'}
+                title={cursorPaused ? '播放光标动效' : '暂停光标动效'}
+                onClick={() => setCursorPaused(value => !value)}
+              ><span aria-hidden="true">▍</span></button>
             </h1>
             <p className="hero-subtitle">
-              你好，我是尾灯白。一个爱折腾的手艺人
+              你好，我是尾灯白。
             </p>
             <p className="hero-description">
-              我平时研究 A 股和 ETF，也喜欢用 AI 写代码、做工具。
-              <br className="desktop-break" />
-              这里记录我做过的项目，以及在投资、学习和生活中的一些尝试。
+              一个投资者，也是一个创造者。喜欢研究市场、探索技术、构建有趣的东西。
+            </p>
+            <p className="hero-description">
+              这里是我的数字自留地，记录思考、实践，以及对更多人生可能性的探索。
             </p>
             <a href="#projects" className="button-primary">
               [ 探索我的作品 <ArrowUpRight size={17} /> ]
