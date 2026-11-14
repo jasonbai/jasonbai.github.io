@@ -16,6 +16,7 @@ import {
   QrCode,
   X,
 } from "lucide-react";
+import AsciiAvatar from "./AsciiAvatar";
 import siteLogo from "./img/logo.png";
 import wechatQrCode from "./img/wechat-qrcode.jpg";
 
@@ -179,10 +180,10 @@ export default function App() {
         </a>
         <nav aria-label="主导航">
           <a href="#projects">
-            作品 <span>01</span>
+            /作品 <span>01</span>
           </a>
           <a href="#about">
-            关于 <span>02</span>
+            /关于 <span>02</span>
           </a>
           <a href="#contact" className="nav-contact">
             找到我 <ArrowUpRight size={15} />
@@ -198,13 +199,13 @@ export default function App() {
             transition={{ duration: 0.8 }}
           >
             <p className="eyebrow">
-              <span className="status-dot" /> INDEPENDENT BUILDER · 持续构建中
+              <span className="status-dot" /> ~/尾灯白 · 独立构建，持续探索
             </p>
             <h1>
               Vibe in,
               <br />
               <span>value out.</span>
-              <i>↗</i>
+              <i className="terminal-cursor">▍</i>
             </h1>
             <p className="hero-subtitle">
               你好，我是尾灯白。一个爱折腾的手艺人
@@ -215,31 +216,10 @@ export default function App() {
               这里记录我做过的项目，以及在投资、学习和生活中的一些尝试。
             </p>
             <a href="#projects" className="button-primary">
-              探索我的作品 <ArrowUpRight size={19} />
+              [ 探索我的作品 <ArrowUpRight size={17} /> ]
             </a>
           </motion.div>
-          <div className="orbit-scene" aria-hidden="true">
-            <div className="orbit-grid" />
-            <div className="orbit-glow" />
-            <div className="orbital orbital-one" />
-            <div className="orbital orbital-two" />
-            <div className="orbital orbital-three" />
-            <div className="core">
-              <span>V</span>
-            </div>
-            <span className="orbit-label label-ai">✳ AI WORKFLOWS</span>
-            <span className="orbit-label label-finance">
-              ↗ FINANCIAL RESEARCH
-            </span>
-            <span className="orbit-label label-systems">
-              ⌘ PERSONAL SYSTEMS
-            </span>
-            <div className="coordinate">
-              IDEAS → SYSTEMS → VALUE
-              <br />
-              EXPERIMENT / BUILD / REPEAT
-            </div>
-          </div>
+          <AsciiAvatar />
           <div className="hero-bottom">
             <span>AI · 金融投研 · 个人系统</span>
             <a href="#projects">
@@ -248,16 +228,6 @@ export default function App() {
             <span>PERSONAL LAB / 2026</span>
           </div>
         </section>
-        <div className="ticker" aria-hidden="true">
-          <div>
-            {[0, 1, 2, 3].map((n) => (
-              <span key={n}>
-                IDEAS INTO SYSTEMS <b>✳</b> BUILD WITH INTENTION <b>✳</b> VIBE
-                IN, VALUE OUT <b>✳</b>{" "}
-              </span>
-            ))}
-          </div>
-        </div>
         <section id="projects" className="site-shell section">
           <motion.div {...reveal} className="section-heading">
             <div>
